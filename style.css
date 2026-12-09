@@ -1,0 +1,687 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.black {
+    width: 100%;
+    height: 800px;
+    background-color: #0B0B0B;
+}
+
+header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 35px 15px;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-left img {
+    width: 35px;
+    height: 35px;
+}
+
+.header-left h1 {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.header-center {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.header-center a {
+    color: #8B8E99;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+#Brands {
+    color: #8B8E99;
+    background-color: #0B0B0B;
+    border: none;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: white;
+}
+
+.showcase {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 50px 20px;
+    gap: 30px;
+}
+
+.showcase-left {
+    max-width: 500px;
+}
+
+.showcase-left h2 {
+    color: white;
+    font-size: 64px;
+    line-height: 125%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.showcase-left p {
+    color: #8B8E99;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    line-height: 125%;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.showcase-right img {
+    width: 100%;
+    max-width: 400px;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 300px;
+    height: 42px;
+    background-color: white;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    padding: 4px 6px 4px 14px;
+    gap: 10px;
+}
+
+#blue-search {
+    font-size: 14px;
+    color: #3858D6;
+}
+
+.search-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 11px;
+    background: transparent;
+}
+
+.search-box input::placeholder {
+    color: #A9ABB5;
+}
+
+.search {
+    width: 75px;
+    height: 30px;
+    border: none;
+    border-radius: 7px;
+    background-color: #3858D6;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.three-watch {
+    width: 1102px;
+    height: 239px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.apple,
+.xiaomi,
+.fitbit {
+    width: 100%;
+    max-width: 354px;
+    min-height: 239px;
+    border-radius: 22px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #e2e2e2;
+}
+
+.apple-left img,
+.xiaomi-left img,
+.fitbit-left img {
+    max-width: 100%;
+}
+
+.three-watch h2 {
+    font-size: 30px;
+    color: #1E1D1D;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.latest {
+    width: 100%;
+    background-color: white;
+    padding: 35px 0;
+    text-align: center;
+}
+
+.latest-title p {
+    color: #3858D6;
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.latest-title .title {
+    color: #1E1D1D;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 35px;
+}
+
+.products {
+    width: 100%;
+    max-width: 644px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 29px;
+}
+
+.product {
+    text-align: center;
+}
+
+.product .watch {
+    width: 100%;
+    max-width: 195px;
+    height: 198px;
+    object-fit: contain;
+    background-color: #F6F6F6;
+}
+
+.product .name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1E1D1D;
+    margin-top: 7px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    margin-top: 3px;
+}
+
+.stars img {
+    width: 12px;
+    height: 12px;
+}
+
+.prices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 3px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.old-price {
+    color: #8B8E99;
+    font-size: 12px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.new-price {
+    color: black;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.view-more {
+    width: 115px;
+    height: 32px;
+    background-color: #3858D6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 38px;
+    cursor: pointer;
+}
+
+.client {
+    width: 100%;
+    margin-top: 50px;
+}
+
+.client-top {
+    text-align: center;
+}
+
+.client-top p {
+    color: #3858D6;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.client-top h4 {
+    font-size: 35px;
+    color: #222;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.client-bottom {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.client-bottom-left,
+.client-bottom-right {
+    width: 100%;
+    max-width: 500px;
+    min-height: 210px;
+    background-color: #F5F5F5;
+    padding: 20px;
+    border-radius: 22px;
+}
+
+.client-bottom-left img:first-of-type,
+.client-bottom-right img:first-of-type {
+    width: 130px;
+    height: 150px;
+    float: left;
+    margin-right: 20px;
+}
+
+.client-bottom-left img,
+.client-bottom-right img {
+    width: 18px;
+    height: 18px;
+}
+
+.client-bottom-left h5,
+.client-bottom-right h5 {
+    font-size: 22px;
+    margin-top: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.client-bottom-left p,
+.client-bottom-right p {
+    font-size: 14px;
+    color: #888;
+    margin-top: 5px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.news {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 377px;
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    gap: 50px;
+    padding: 30px;
+    background-color: #F5F5F5;
+}
+
+.news-left {
+    max-width: 450px;
+}
+
+.news-left h6 {
+    font-size: 30px;
+    color: #1E1D1D;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.news-left p {
+    font-size: 16px;
+    color: #8B8E99;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.news-right img {
+    width: 100%;
+    max-width: 350px;
+}
+
+.search-box1 {
+    width: 100%;
+    max-width: 300px;
+    height: 42px;
+    background-color: white;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    padding: 4px 6px 4px 14px;
+    gap: 10px;
+}
+
+.search-box1 input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 11px;
+    background: transparent;
+}
+
+.search-box1 input::placeholder {
+    color: #A9ABB5;
+}
+
+.search1 {
+    width: 75px;
+    height: 30px;
+    border: none;
+    border-radius: 7px;
+    background-color: #3858D6;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+footer {
+    width: 100vw;
+    height: 55px;
+    margin-left: calc(50% - 50vw);
+    background-color: #0B0B0B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer a {
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 150;
+    font-style: normal;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.product,
+.apple,
+.xiaomi,
+.fitbit,
+.client-bottom-left,
+.client-bottom-right {
+    animation: 1s ease;
+}
+
+@keyframes ochilish {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        gap: 15px;
+    }
+
+    .header-center {
+        gap: 15px;
+    }
+
+    .showcase-left h2 {
+        font-size: 48px;
+    }
+
+    .three-watch {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .news {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .black {
+        min-height: auto;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 20px 10px;
+    }
+
+    .header-center {
+        gap: 12px;
+    }
+
+    .header-center a,
+    #Brands {
+        font-size: 13px;
+    }
+
+    .header-right {
+        margin-top: 5px;
+    }
+
+    .showcase {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 10px;
+    }
+
+    .showcase-left h2 {
+        font-size: 38px;
+    }
+
+    .showcase-left p {
+        font-size: 13px;
+    }
+
+    .search-box {
+        margin: auto;
+    }
+
+    .showcase-right img {
+        max-width: 280px;
+    }
+
+    .three-watch {
+        flex-direction: column;
+        padding: 25px 5px;
+    }
+
+    .apple,
+    .xiaomi,
+    .fitbit {
+        max-width: 100%;
+        min-height: 190px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 10px;
+        padding: 0 5px;
+    }
+
+    .product .watch {
+        height: 150px;
+    }
+
+    .latest-title .title {
+        font-size: 23px;
+    }
+
+    .client-top h4 {
+        font-size: 25px;
+    }
+
+    .client-bottom {
+        padding: 0 5px;
+    }
+
+    .client-bottom-left,
+    .client-bottom-right {
+        min-height: 190px;
+        padding: 15px;
+    }
+
+    .client-bottom-left img:first-of-type,
+    .client-bottom-right img:first-of-type {
+        width: 100px;
+        height: 120px;
+        margin-right: 12px;
+    }
+
+    .client-bottom-left h5,
+    .client-bottom-right h5 {
+        font-size: 18px;
+    }
+
+    .client-bottom-left p,
+    .client-bottom-right p {
+        font-size: 12px;
+    }
+
+    .news {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .news-left h6 {
+        font-size: 25px;
+    }
+
+    .news-left p {
+        font-size: 14px;
+    }
+
+    .search-box1 {
+        margin: auto;
+    }
+
+    .news-right img {
+        max-width: 230px;
+    }
+
+    footer {
+        min-height: 55px;
+    }
+}
+
+@media (max-width: 380px) {
+    .header-center {
+        gap: 8px;
+    }
+
+    .header-center a,
+    #Brands {
+        font-size: 11px;
+    }
+
+    .showcase-left h2 {
+        font-size: 32px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product .watch {
+        max-width: 195px;
+        height: 180px;
+    }
+
+    .client-bottom-left img:first-of-type,
+    .client-bottom-right img:first-of-type {
+        width: 85px;
+        height: 105px;
+    }
+}
